@@ -1,0 +1,20 @@
+# NLU-Pipeline – Abhängigkeiten
+# ==============================
+# Installation:
+#   pip install -r requirements.txt
+#   python -m spacy download de_core_news_lg
+
+# Sprachverarbeitung (Deutsch)
+spacy>=3.7.0
+
+# Semantische Intent-Klassifikation
+semantic-router>=0.0.47
+
+# Sentence-Embeddings (Multilingual, inkl. Deutsch)
+sentence-transformers>=2.7.0
+
+# Numerische Berechnungen (Cosine-Ähnlichkeit)
+numpy>=1.24.0
+
+# Optional: GPU-Beschleunigung für PyTorch / sentence-transformers
+# torch>=2.0.0
